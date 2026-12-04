@@ -16,3 +16,9 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# 运行时数据（项目 JSON / 演示输出）
+var/projects/*.json
+var/demo/*.json
+var/*.log
+.DS_Store
