@@ -1,0 +1,267 @@
+{
+  "_meta": {
+    "note": "虚构原料库，仅用于调香迭代助手演示，不代表真实商品规格",
+    "families": ["citrus", "green", "floral", "fruity", "spicy", "woody", "resinous", "gourmand", "musk"],
+    "families_zh": {
+      "citrus": "柑橘调",
+      "green": "青绿调",
+      "floral": "花香调",
+      "fruity": "果香调",
+      "spicy": "辛香调",
+      "woody": "木香调",
+      "resinous": "树脂香脂调",
+      "gourmand": "美食调",
+      "musk": "麝香调"
+    },
+    "volatility_legend": "0=定香(基香) ~ 1=高挥发(头香); tenacity 为留香力 1-10",
+    "limit_legend": "limits 为该原料在各产品类别中的最大质量百分比，null=无特定限制",
+    "currency": "CNY/kg"
+  },
+  "ingredients": [
+    {
+      "id": "ING-001", "name_zh": "香柠檬油(天然)", "name_en": "Bergamot Oil",
+      "family": "citrus", "volatility": 0.95, "tenacity": 2, "cost": 1800,
+      "allergen": "AL-lim", "natural": true,
+      "limits": {"fine_fragrance": null, "leave_on": 0.4, "rinse_off": null, "candle": null},
+      "profile": {"citrus": 0.85, "green": 0.1, "floral": 0.05}
+    },
+    {
+      "id": "ING-002", "name_zh": "柠檬烯(合成)", "name_en": "Limonene Synth",
+      "family": "citrus", "volatility": 0.98, "tenacity": 1, "cost": 120,
+      "allergen": "AL-lim", "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"citrus": 0.95, "green": 0.05}
+    },
+    {
+      "id": "ING-003", "name_zh": "甜橙油(天然)", "name_en": "Sweet Orange Oil",
+      "family": "citrus", "volatility": 0.96, "tenacity": 2, "cost": 320,
+      "allergen": "AL-lim", "natural": true,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"citrus": 0.9, "fruity": 0.1}
+    },
+    {
+      "id": "ING-004", "name_zh": "乙酸芳樟酯(合成)", "name_en": "Linalyl Acetate",
+      "family": "citrus", "volatility": 0.9, "tenacity": 3, "cost": 150,
+      "allergen": null, "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"citrus": 0.6, "floral": 0.3, "green": 0.1}
+    },
+    {
+      "id": "ING-005", "name_zh": "柚子腈(合成)", "name_en": "Grapefruit Nitrile",
+      "family": "citrus", "volatility": 0.92, "tenacity": 3, "cost": 680,
+      "allergen": null, "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"citrus": 0.8, "green": 0.15, "fruity": 0.05}
+    },
+    {
+      "id": "ING-006", "name_zh": "叶醇(天然级)", "name_en": "Leaf Alcohol",
+      "family": "green", "volatility": 0.93, "tenacity": 1, "cost": 900,
+      "allergen": null, "natural": true,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"green": 0.95}
+    },
+    {
+      "id": "ING-007", "name_zh": "乙酸苏合香酯(合成)", "name_en": "Styrallyl Acetate",
+      "family": "green", "volatility": 0.88, "tenacity": 2, "cost": 420,
+      "allergen": null, "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"green": 0.7, "fruity": 0.2, "floral": 0.1}
+    },
+    {
+      "id": "ING-008", "name_zh": "薰衣草油(天然)", "name_en": "Lavender Oil",
+      "family": "green", "volatility": 0.8, "tenacity": 4, "cost": 760,
+      "allergen": "AL-lin", "natural": true,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"green": 0.55, "floral": 0.3, "woody": 0.15}
+    },
+    {
+      "id": "ING-009", "name_zh": "芳樟醇(合成)", "name_en": "Linalool Synth",
+      "family": "green", "volatility": 0.85, "tenacity": 3, "cost": 110,
+      "allergen": "AL-lin", "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"green": 0.45, "floral": 0.4, "citrus": 0.15}
+    },
+    {
+      "id": "ING-010", "name_zh": "大马士革玫瑰精油(天然)", "name_en": "Damask Rose Otto",
+      "family": "floral", "volatility": 0.6, "tenacity": 6, "cost": 52000,
+      "allergen": "AL-ger", "natural": true,
+      "limits": {"fine_fragrance": 0.2, "leave_on": 0.05, "rinse_off": 0.2, "candle": null},
+      "profile": {"floral": 0.9, "green": 0.05, "resinous": 0.05}
+    },
+    {
+      "id": "ING-011", "name_zh": "香茅醇(合成)", "name_en": "Citronellol",
+      "family": "floral", "volatility": 0.65, "tenacity": 5, "cost": 240,
+      "allergen": "AL-cit", "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"floral": 0.85, "green": 0.1, "citrus": 0.05}
+    },
+    {
+      "id": "ING-012", "name_zh": "苯乙醇(合成)", "name_en": "Phenethyl Alcohol",
+      "family": "floral", "volatility": 0.7, "tenacity": 4, "cost": 95,
+      "allergen": null, "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"floral": 0.9, "green": 0.1}
+    },
+    {
+      "id": "ING-013", "name_zh": "茉莉净油(天然)", "name_en": "Jasmine Absolute",
+      "family": "floral", "volatility": 0.55, "tenacity": 7, "cost": 38000,
+      "allergen": "AL-ben", "natural": true,
+      "limits": {"fine_fragrance": 0.3, "leave_on": 0.07, "rinse_off": 0.3, "candle": null},
+      "profile": {"floral": 0.75, "green": 0.15, "fruity": 0.1}
+    },
+    {
+      "id": "ING-014", "name_zh": "乙酸苄酯(合成)", "name_en": "Benzyl Acetate",
+      "family": "floral", "volatility": 0.72, "tenacity": 3, "cost": 85,
+      "allergen": "AL-ben", "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"floral": 0.8, "fruity": 0.2}
+    },
+    {
+      "id": "ING-015", "name_zh": "羟基香茅醛(合成)", "name_en": "Hydroxycitronellal",
+      "family": "floral", "volatility": 0.5, "tenacity": 7, "cost": 310,
+      "allergen": "AL-hyd", "natural": false,
+      "limits": {"fine_fragrance": 1.0, "leave_on": 0.6, "rinse_off": 1.0, "candle": null},
+      "profile": {"floral": 0.85, "green": 0.15}
+    },
+    {
+      "id": "ING-016", "name_zh": "铃兰醛(合成)", "name_en": "Lilial (fictional grade)",
+      "family": "floral", "volatility": 0.45, "tenacity": 7, "cost": 430,
+      "allergen": "AL-lil", "natural": false,
+      "limits": {"fine_fragrance": 0.5, "leave_on": 0.2, "rinse_off": 0.4, "candle": null},
+      "profile": {"floral": 0.9, "green": 0.1}
+    },
+    {
+      "id": "ING-017", "name_zh": "风信子素(合成)", "name_en": "Hyacinthin",
+      "family": "floral", "volatility": 0.68, "tenacity": 4, "cost": 520,
+      "allergen": null, "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"floral": 0.7, "green": 0.3}
+    },
+    {
+      "id": "ING-018", "name_zh": "己酸烯丙酯(合成)", "name_en": "Allyl Caproate",
+      "family": "fruity", "volatility": 0.88, "tenacity": 2, "cost": 210,
+      "allergen": null, "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": 0.15, "rinse_off": 0.25, "candle": null},
+      "profile": {"fruity": 0.95}
+    },
+    {
+      "id": "ING-019", "name_zh": "桃醛(合成)", "name_en": "Gamma-Undecalactone",
+      "family": "fruity", "volatility": 0.4, "tenacity": 8, "cost": 380,
+      "allergen": null, "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"fruity": 0.75, "gourmand": 0.2, "floral": 0.05}
+    },
+    {
+      "id": "ING-020", "name_zh": "覆盆子酮(合成)", "name_en": "Raspberry Ketone",
+      "family": "fruity", "volatility": 0.35, "tenacity": 8, "cost": 560,
+      "allergen": null, "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"fruity": 0.7, "gourmand": 0.3}
+    },
+    {
+      "id": "ING-021", "name_zh": "丁香花蕾油(天然)", "name_en": "Clove Bud Oil",
+      "family": "spicy", "volatility": 0.5, "tenacity": 7, "cost": 640,
+      "allergen": "AL-eug", "natural": true,
+      "limits": {"fine_fragrance": 0.5, "leave_on": 0.1, "rinse_off": 0.2, "candle": null},
+      "profile": {"spicy": 0.8, "woody": 0.15, "resinous": 0.05}
+    },
+    {
+      "id": "ING-022", "name_zh": "丁香酚(合成)", "name_en": "Eugenol Synth",
+      "family": "spicy", "volatility": 0.52, "tenacity": 6, "cost": 260,
+      "allergen": "AL-eug", "natural": false,
+      "limits": {"fine_fragrance": 0.5, "leave_on": 0.1, "rinse_off": 0.2, "candle": null},
+      "profile": {"spicy": 0.85, "woody": 0.1, "resinous": 0.05}
+    },
+    {
+      "id": "ING-023", "name_zh": "肉桂醛(合成)", "name_en": "Cinnamic Aldehyde",
+      "family": "spicy", "volatility": 0.6, "tenacity": 5, "cost": 340,
+      "allergen": "AL-cin", "natural": false,
+      "limits": {"fine_fragrance": 0.2, "leave_on": 0.05, "rinse_off": 0.1, "candle": null},
+      "profile": {"spicy": 0.9, "resinous": 0.1}
+    },
+    {
+      "id": "ING-024", "name_zh": "豆蔻油(天然)", "name_en": "Cardamom Oil",
+      "family": "spicy", "volatility": 0.75, "tenacity": 4, "cost": 2900,
+      "allergen": "AL-lim", "natural": true,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"spicy": 0.6, "citrus": 0.25, "green": 0.15}
+    },
+    {
+      "id": "ING-025", "name_zh": "檀香醇(合成)", "name_en": "Santalol Synth",
+      "family": "woody", "volatility": 0.15, "tenacity": 10, "cost": 1450,
+      "allergen": null, "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"woody": 0.9, "resinous": 0.1}
+    },
+    {
+      "id": "ING-026", "name_zh": "迈索尔檀香木油(天然)", "name_en": "Mysore Sandalwood Oil",
+      "family": "woody", "volatility": 0.12, "tenacity": 10, "cost": 18000,
+      "allergen": null, "natural": true,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"woody": 0.85, "resinous": 0.15}
+    },
+    {
+      "id": "ING-027", "name_zh": "广藿香油(天然)", "name_en": "Patchouli Oil",
+      "family": "woody", "volatility": 0.2, "tenacity": 9, "cost": 980,
+      "allergen": null, "natural": true,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"woody": 0.7, "resinous": 0.2, "green": 0.1}
+    },
+    {
+      "id": "ING-028", "name_zh": "香根草油(天然)", "name_en": "Vetiver Oil",
+      "family": "woody", "volatility": 0.18, "tenacity": 9, "cost": 3200,
+      "allergen": null, "natural": true,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"woody": 0.8, "green": 0.1, "resinous": 0.1}
+    },
+    {
+      "id": "ING-029", "name_zh": "乙酰基柏木烯(合成)", "name_en": "Acetyl Cedrene",
+      "family": "woody", "volatility": 0.25, "tenacity": 8, "cost": 290,
+      "allergen": null, "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"woody": 0.9, "resinous": 0.1}
+    },
+    {
+      "id": "ING-030", "name_zh": "降龙涎香醚(合成)", "name_en": "Ambroxan",
+      "family": "resinous", "volatility": 0.1, "tenacity": 10, "cost": 4200,
+      "allergen": null, "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"resinous": 0.75, "woody": 0.2, "musk": 0.05}
+    },
+    {
+      "id": "ING-031", "name_zh": "秘鲁香脂(天然)", "name_en": "Balsam Peru",
+      "family": "resinous", "volatility": 0.22, "tenacity": 9, "cost": 1100,
+      "allergen": "AL-ben", "natural": true,
+      "limits": {"fine_fragrance": 0.4, "leave_on": 0.1, "rinse_off": 0.4, "candle": null},
+      "profile": {"resinous": 0.6, "gourmand": 0.25, "woody": 0.15}
+    },
+    {
+      "id": "ING-032", "name_zh": "安息香树脂(天然)", "name_en": "Benzoin Resinoid",
+      "family": "resinous", "volatility": 0.16, "tenacity": 9, "cost": 860,
+      "allergen": "AL-ben", "natural": true,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"resinous": 0.7, "vanilla": 0.0, "gourmand": 0.2, "woody": 0.1}
+    },
+    {
+      "id": "ING-033", "name_zh": "香兰素(合成)", "name_en": "Vanillin",
+      "family": "gourmand", "volatility": 0.3, "tenacity": 8, "cost": 180,
+      "allergen": null, "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": 0.5},
+      "profile": {"gourmand": 0.85, "resinous": 0.15}
+    },
+    {
+      "id": "ING-034", "name_zh": "乙基香兰素(合成)", "name_en": "Ethyl Vanillin",
+      "family": "gourmand", "volatility": 0.28, "tenacity": 8, "cost": 420,
+      "allergen": null, "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": 0.3},
+      "profile": {"gourmand": 0.9, "resinous": 0.1}
+    },
+    {
+      "id": "ING-035", "name_zh": "佳乐麝香(合成)", "name_en": "Galaxolide",
+      "family": "musk", "volatility": 0.08, "tenacity": 10, "cost": 350,
+      "allergen": null, "natural": false,
+      "limits": {"fine_fragrance": null, "leave_on": null, "rinse_off": null, "candle": null},
+      "profile": {"musk": 0.9, "woody": 0.1}
+    }
+  ]
+}

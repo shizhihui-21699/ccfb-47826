@@ -1,0 +1,56 @@
+{
+  "categories": {
+    "fine_fragrance": {
+      "name_zh": "香水(驻留型高浓度)",
+      "typical_fragrance_dose_pct": 100,
+      "allergen_thresholds": {
+        "AL-lim": 0.001, "AL-lin": 0.001, "AL-cit": 0.001,
+        "AL-ger": 0.001, "AL-ben": 0.001, "AL-eug": 0.001,
+        "AL-cin": 0.001, "AL-hyd": 0.001, "AL-lil": 0.001
+      },
+      "legal_caps_multiplier": 20.0
+    },
+    "leave_on": {
+      "name_zh": "驻留类护肤品(乳液/面霜)",
+      "typical_fragrance_dose_pct": 1,
+      "allergen_thresholds": {
+        "AL-lim": 0.01, "AL-lin": 0.01, "AL-cit": 0.01,
+        "AL-ger": 0.01, "AL-ben": 0.01, "AL-eug": 0.01,
+        "AL-cin": 0.01, "AL-hyd": 0.01, "AL-lil": 0.01
+      },
+      "legal_caps_multiplier": 5.0
+    },
+    "rinse_off": {
+      "name_zh": "淋洗类(沐浴露/洗发水)",
+      "typical_fragrance_dose_pct": 0.5,
+      "allergen_thresholds": {
+        "AL-lim": 0.01, "AL-lin": 0.01, "AL-cit": 0.01,
+        "AL-ger": 0.01, "AL-ben": 0.01, "AL-eug": 0.01,
+        "AL-cin": 0.01, "AL-hyd": 0.01, "AL-lil": 0.01
+      },
+      "legal_caps_multiplier": 10.0
+    },
+    "candle": {
+      "name_zh": "香薰蜡烛",
+      "typical_fragrance_dose_pct": 6,
+      "allergen_thresholds": {
+        "AL-lim": 0.01, "AL-lin": 0.01, "AL-cit": 0.01,
+        "AL-ger": 0.01, "AL-ben": 0.01, "AL-eug": 0.01,
+        "AL-cin": 0.01, "AL-hyd": 0.01, "AL-lil": 0.01
+      },
+      "legal_caps_multiplier": 15.0
+    }
+  },
+  "allergens": {
+    "AL-lim": {"name_zh": "柠檬烯", "name_en": "Limonene"},
+    "AL-lin": {"name_zh": "芳樟醇", "name_en": "Linalool"},
+    "AL-cit": {"name_zh": "香茅醇", "name_en": "Citronellol"},
+    "AL-ger": {"name_zh": "香叶醇", "name_en": "Geraniol"},
+    "AL-ben": {"name_zh": "苄基类(苯甲酸苄酯/乙酸苄酯口径)", "name_en": "Benzyl group"},
+    "AL-eug": {"name_zh": "丁香酚", "name_en": "Eugenol"},
+    "AL-cin": {"name_zh": "肉桂醛", "name_en": "Cinnamal"},
+    "AL-hyd": {"name_zh": "羟基异己基-3-环己烯甲醛", "name_en": "Hydroxycitronellal"},
+    "AL-lil": {"name_zh": "铃兰醛(丁苯基甲基丙醛口径)", "name_en": "Lilial"}
+  },
+  "_threshold_note": "allergen_thresholds 为标签声明阈值(成品质量分数); legal_caps_multiplier 为法定限量相对声明阈值的倍数。两者是不同概念: 法定限量内可用但超声明阈值就必须标注。香精内允许浓度 = 成品值 / 香精添加比例。"
+}
